@@ -21,6 +21,7 @@ wp-admin/
 wp-includes/
 wp-content/*
 
+!wp-content/themes/astra-child/
 !wp-content/themes/astra-child/*
 *.php
 !index.php
