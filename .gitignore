@@ -19,7 +19,7 @@ wp-config-sample.php
 # Katalogi główne WordPressa – nie śledzimy rdzenia
 wp-admin/
 wp-includes/
-wp-content/*
+wp-content/
 
 !wp-content/themes/astra-child/
 !wp-content/themes/astra-child/*
