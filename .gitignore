@@ -1,0 +1,27 @@
+# WordPress - ignore core, configuration, examples, uploads and logs.
+# https://github.com/github/gitignore/blob/main/WordPress.gitignore
+
+# Pliki systemowe i IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+npm-debug.log
+yarn-debug.log
+
+# Pliki środowiskowe i konfiguracyjne
+wp-config.php
+wp-config-sample.php
+.htaccess
+.env
+*.sql
+
+# Katalogi główne WordPressa – nie śledzimy rdzenia
+wp-admin/
+wp-includes/
+wp-content/*
+
+!wp-content/themes/astra-child/
+*.php
+!index.php
+
