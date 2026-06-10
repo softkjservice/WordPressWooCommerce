@@ -19,7 +19,17 @@ wp-config-sample.php
 # Katalogi główne WordPressa – nie śledzimy rdzenia
 wp-admin/
 wp-includes/
-wp-content/
+
+# Wszystko poza astra-child
+wp-content/backups-dup-lite/
+wp-content/languages/
+wp-content/plugins/
+wp-content/themes/astra/
+wp-content/upgrade/
+wp-content/uploads/
+wp-content/wpvivid_staging/
+wp-content/wpvivid_uploads/
+wp-content/wpvividbackups/
 
 !wp-content/themes/astra-child/
 !wp-content/themes/astra-child/*
